@@ -1,4 +1,4 @@
-# GreenCart UI automation
+# GreenCartApplication
 
 This project uses Playwright Java with TestNG and the Page Object Model.
 
